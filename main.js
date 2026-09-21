@@ -63,19 +63,22 @@ async function downloadTarball(tarball_filename) {
     // expect that at least some of these mirrors will continue working. It only needs to be updated
     // if the upstream list changes *significantly*.
     mirrors = [
-      "https://pkg.machengine.org/zig",
-      "https://zigmirror.hryx.net/zig",
-      "https://zig.linus.dev/zig",
-      "https://zig.squirl.dev",
-      "https://zig.florent.dev",
+      "https://pkg.hexops.org/zig        ",
+      "https://zigmirror.hryx.net/zig    ",
+      "https://zig.linus.dev/zig         ",
+      "https://zig.squirl.dev            ",
       "https://zig.mirror.mschae23.de/zig",
-      "https://zigmirror.meox.dev",
       "https://ziglang.freetls.fastly.net",
-      "https://zig.tilok.dev",
-      "https://zig-mirror.tsimnet.eu/zig",
-      "https://zig.karearl.com/zig",
-      "https://pkg.earth/zig",
+      "https://zig.tilok.dev             ",
+      "https://zig-mirror.tsimnet.eu/zig ",
+      "https://zig.karearl.com/zig       ",
+      "https://pkg.earth/zig             ",
       "https://fs.liujiacai.net/zigbuilds",
+      "https://zigmirror.com             ",
+      "https://zig.chainsafe.dev         ",
+      "https://zig.savalione.com         ",
+      "https://zig.bcr.ist               ",
+      "https://zig.vortan.dev/zig        ",
     ];
   }
 
