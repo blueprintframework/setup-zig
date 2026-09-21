@@ -32,12 +32,13 @@ jobs:
         zig_version:
           - 'master'
           - 'latest'
-          - '2024.5.0-mach'
+          - '2026.4.10-mach' # Try to keep up to date with the latest nominated mach version
           - '0.14.0'
           - '0.14.1' # zig-linux-x86_64 -> zig-x86_64-linux
           - '0.15.0'
           - '0.15.1' # armv7a -> arm (though testing on ARM is TODO!)
           - '0.15.2' # some x.x.2
+          - '0.16.0'
     steps:
     - name: 'Checkout'
       uses: 'https://code.forgejo.org/actions/checkout@v3'
