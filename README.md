@@ -1,4 +1,7 @@
 # setup-zig
+> [!NOTE]
+> This is a fork of the https://codeberg.org/mlugg/setup-zig repo
+
 
 Install the Zig compiler for use in a Forgejo Actions or GitHub Actions workflow, and preserve the Zig cache
 across workflow runs.
@@ -12,7 +15,7 @@ jobs:
     name: Build and Test
     steps:
       - uses: actions/checkout@v3
-      - uses: https://codeberg.org/mlugg/setup-zig@v2
+      - uses: blueprintframework/setup-zig@v2
       - run: zig build test
 ```
 
@@ -20,7 +23,7 @@ jobs:
 > When using GitHub Actions, the `setup-zig` URL in the example above must be replaced with a simple
 > repository reference, because GitHub Actions does not support Actions hosted outside of GitHub:
 > ```yaml
->       - uses: mlugg/setup-zig@v2
+>       - uses: blueprintframework/setup-zig@v2
 > ```
 
 This will automatically download Zig and install it to `PATH`.
@@ -33,7 +36,7 @@ the Zig version from the `minimum_zig_version` field in `build.zig.zon`, falling
 isn't possible.
 
 ```yaml
-  - uses: https://codeberg.org/mlugg/setup-zig@v2
+  - uses: blueprintframework/setup-zig@v2
     with:
       version: 0.13.0
 ```
@@ -45,7 +48,7 @@ isn't possible.
 If you want to use one specific mirror, you can set it using the `mirror` option:
 
 ```yaml
-  - uses: https://codeberg.org/mlugg/setup-zig@v2
+  - uses::blueprintframework/setup-zig@v2
     with:
       mirror: 'https://pkg.machengine.org/zig'
 ```
